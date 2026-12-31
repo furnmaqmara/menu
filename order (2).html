@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اطلب من فرن مقمرة — استلام من الفرع أو توصيل</title>
+<meta name="description" content="اطلب من فرن مقمرة في حي إشبيلية بالرياض: بيتزا وفطائر وفلافل وسندويتشات. استلام من الفرع أو توصيل، والدفع عند الاستلام. التوصيل مجاني ضمن 10 كم من الفرع.">
+<link rel="canonical" href="https://furnmaqmara.github.io/menu/order.html">
+<meta name="robots" content="index,follow">
+<style>
+  :root { --red:#E30713; --deep:#791011; --cream:#F8EFE3; --ink:#1b1414; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+         background:var(--cream); color:var(--ink); line-height:1.7; }
+  a { color:var(--deep); }
+  header.top { background:var(--red); color:#fff; padding:14px 16px; position:sticky; top:0; z-index:20;
+                display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  header.top a { color:#fff; text-decoration:none; font-weight:700; }
+  .wrap { max-width:760px; margin:0 auto; padding:16px; }
+  h1 { font-size:1.35rem; margin:.2rem 0 .6rem; }
+  h2 { font-size:1.1rem; margin:1.2rem 0 .4rem; color:var(--deep); }
+  .menu-block { background:#fff; border-radius:14px; padding:12px 14px; margin-bottom:14px;
+                 box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  ul.items { list-style:none; margin:0; padding:0; }
+  .item { display:flex; align-items:center; justify-content:space-between; gap:10px;
+           padding:10px 0; border-bottom:1px solid #f0e7da; }
+  .item:last-child { border-bottom:0; }
+  .item-info { display:flex; flex-direction:column; }
+  .item-name { font-weight:600; }
+  .item-price { color:#6b5b4b; font-size:.95rem; }
+  .add { background:var(--red); color:#fff; border:0; border-radius:10px; padding:8px 16px;
+          font:inherit; font-weight:700; cursor:pointer; }
+  .add:active { transform:scale(.97); }
+  .bar { position:sticky; bottom:0; background:var(--deep); color:#fff; padding:10px 16px;
+          display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .bar button { background:#fff; color:var(--deep); border:0; border-radius:10px; padding:10px 18px;
+                 font:inherit; font-weight:800; cursor:pointer; }
+  .hidden { display:none !important; }
+  .card { background:#fff; border-radius:14px; padding:16px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  label { display:block; font-weight:600; margin:12px 0 4px; }
+  input[type=text], input[type=tel], textarea, select {
+      width:100%; padding:11px 12px; border:1px solid #d9cbb8; border-radius:10px; font:inherit; background:#fff; }
+  .row2 { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .cart-line { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 0;
+                border-bottom:1px solid #f0e7da; }
+  .qty { display:flex; align-items:center; gap:8px; }
+  .qty button { width:34px; height:34px; border-radius:9px; border:1px solid #d9cbb8; background:#fff;
+                 font:inherit; font-weight:800; cursor:pointer; }
+  .total { display:flex; justify-content:space-between; font-weight:800; margin-top:12px; font-size:1.1rem; }
+  .primary { width:100%; background:var(--red); color:#fff; border:0; border-radius:12px; padding:14px;
+              font:inherit; font-weight:800; font-size:1.05rem; cursor:pointer; margin-top:14px; }
+  .primary[disabled] { opacity:.45; cursor:not-allowed; }
+  .note { font-size:.92rem; color:#6b5b4b; }
+  .ok { background:#eaf6ec; border:1px solid #b9dfc0; color:#1d5c2a; padding:12px; border-radius:12px; }
+  .order-no { font-size:1.4rem; font-weight:900; letter-spacing:.5px; }
+  footer { text-align:center; padding:26px 16px 60px; color:#6b5b4b; font-size:.9rem; }
+  .back { background:#fff; color:var(--deep); border:1px solid #d9cbb8; border-radius:10px; padding:8px 14px;
+           font:inherit; cursor:pointer; }
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="index.html">فرن مقمرة</a>
+  <a href="index.html">القائمة الكاملة</a>
+</header>
+
+<div class="wrap" id="view-menu">
+  <h1>اطلب الآن</h1>
+  <p class="note">اختر أصنافك، ثم أكمل الطلب. الدفع عند الاستلام أو عند الاستلام من الفرع.
+  التوصيل مجاني ضمن 10 كم من الفرع، وخارج هذا النطاق تُبلغك الفرع بأجرة التوصيل قبل تأكيد الطلب.
+  <a href="policies.html">سياسة التوصيل والإرجاع</a>.</p>
+  
+      <section class="menu-block">
+        <h2>الفطائر والصامولي</h2>
+        <ul class="items">
+        <li class="item" data-id="p1" data-name="فطيرة فلافل" data-price="10" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة فلافل</span>
+            <span class="item-price"><bdi>10</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة فلافل إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p2" data-name="صامولي فلافل" data-price="5" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي فلافل</span>
+            <span class="item-price"><bdi>5</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي فلافل إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p3" data-name="فطيرة كبدة" data-price="10" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة كبدة</span>
+            <span class="item-price"><bdi>10</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة كبدة إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p4" data-name="صامولي كبدة" data-price="4" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي كبدة</span>
+            <span class="item-price"><bdi>4</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي كبدة إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p5" data-name="فطيرة بيض مسلوق" data-price="6" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة بيض مسلوق</span>
+            <span class="item-price"><bdi>6</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة بيض مسلوق إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p6" data-name="صامولي بيض مسلوق" data-price="2" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي بيض مسلوق</span>
+            <span class="item-price"><bdi>2</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي بيض مسلوق إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p7" data-name="فطيرة تونة" data-price="10" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة تونة</span>
+            <span class="item-price"><bdi>10</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة تونة إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p8" data-name="صامولي تونة" data-price="6" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي تونة</span>
+            <span class="item-price"><bdi>6</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي تونة إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p9" data-name="فطيرة شكشوكة" data-price="7" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة شكشوكة</span>
+            <span class="item-price"><bdi>7</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة شكشوكة إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p10" data-name="صامولي شكشوكة" data-price="4" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي شكشوكة</span>
+            <span class="item-price"><bdi>4</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي شكشوكة إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p11" data-name="فطيرة بطاطس" data-price="6" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة بطاطس</span>
+            <span class="item-price"><bdi>6</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة بطاطس إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p12" data-name="صامولي بطاطس" data-price="3" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي بطاطس</span>
+            <span class="item-price"><bdi>3</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي بطاطس إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p13" data-name="فطيرة بيض مقلي" data-price="5" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة بيض مقلي</span>
+            <span class="item-price"><bdi>5</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة بيض مقلي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p14" data-name="صامولي بيض مقلي" data-price="2" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي بيض مقلي</span>
+            <span class="item-price"><bdi>2</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي بيض مقلي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p15" data-name="فطيرة دجاج" data-price="14" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة دجاج</span>
+            <span class="item-price"><bdi>14</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة دجاج إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p16" data-name="صامولي دجاج" data-price="4" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي دجاج</span>
+            <span class="item-price"><bdi>4</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي دجاج إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p17" data-name="فطيرة حلومي" data-price="7" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة حلومي</span>
+            <span class="item-price"><bdi>7</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة حلومي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p18" data-name="صامولي حلومي" data-price="7" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي حلومي</span>
+            <span class="item-price"><bdi>7</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي حلومي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p19" data-name="فطيرة جبن سائل" data-price="7" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة جبن سائل</span>
+            <span class="item-price"><bdi>7</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة جبن سائل إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p20" data-name="صامولي جبن سائل" data-price="2" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي جبن سائل</span>
+            <span class="item-price"><bdi>2</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي جبن سائل إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p21" data-name="فطيرة جبنة عكاوي" data-price="7" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة جبنة عكاوي</span>
+            <span class="item-price"><bdi>7</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة جبنة عكاوي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p22" data-name="صامولي جبنة عكاوي" data-price="5" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي جبنة عكاوي</span>
+            <span class="item-price"><bdi>5</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي جبنة عكاوي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p23" data-name="فطيرة جبنة شيدر" data-price="7" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">فطيرة جبنة شيدر</span>
+            <span class="item-price"><bdi>7</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة جبنة شيدر إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p24" data-name="صامولي جبنة شيدر" data-price="6" data-section="الفطائر والصامولي">
+          <div class="item-info">
+            <span class="item-name">صامولي جبنة شيدر</span>
+            <span class="item-price"><bdi>6</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صامولي جبنة شيدر إلى السلة">أضف</button>
+        </li></ul>
+      </section>
+      <section class="menu-block">
+        <h2>سندويتشات الفلافل</h2>
+        <ul class="items">
+        <li class="item" data-id="p25" data-name="سندويتش مشكل فلافل عادي" data-price="5" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">سندويتش مشكل فلافل عادي</span>
+            <span class="item-price"><bdi>5</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف سندويتش مشكل فلافل عادي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p26" data-name="سندويتش فلافل جبن" data-price="6" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">سندويتش فلافل جبن</span>
+            <span class="item-price"><bdi>6</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف سندويتش فلافل جبن إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p27" data-name="سندويتش فلافل حمص" data-price="6" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">سندويتش فلافل حمص</span>
+            <span class="item-price"><bdi>6</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف سندويتش فلافل حمص إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p28" data-name="سندويتش مشكل فلافل بالبيض" data-price="6" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">سندويتش مشكل فلافل بالبيض</span>
+            <span class="item-price"><bdi>6</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف سندويتش مشكل فلافل بالبيض إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p29" data-name="سندويتش مشكل فلافل حمص بيض" data-price="7" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">سندويتش مشكل فلافل حمص بيض</span>
+            <span class="item-price"><bdi>7</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف سندويتش مشكل فلافل حمص بيض إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p30" data-name="فطيرة فلافل سبشل" data-price="12" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">فطيرة فلافل سبشل</span>
+            <span class="item-price"><bdi>12</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة فلافل سبشل إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p31" data-name="سندويتش فلافل عربي" data-price="10" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">سندويتش فلافل عربي</span>
+            <span class="item-price"><bdi>10</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف سندويتش فلافل عربي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p32" data-name="سندويتش عربي دجاج" data-price="12" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">سندويتش عربي دجاج</span>
+            <span class="item-price"><bdi>12</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف سندويتش عربي دجاج إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p33" data-name="سندويتش عربي نقانق" data-price="12" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">سندويتش عربي نقانق</span>
+            <span class="item-price"><bdi>12</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف سندويتش عربي نقانق إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p34" data-name="فطيرة نقانق" data-price="14" data-section="سندويتشات الفلافل">
+          <div class="item-info">
+            <span class="item-name">فطيرة نقانق</span>
+            <span class="item-price"><bdi>14</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف فطيرة نقانق إلى السلة">أضف</button>
+        </li></ul>
+      </section>
+      <section class="menu-block">
+        <h2>البوكسات</h2>
+        <ul class="items">
+        <li class="item" data-id="p35" data-name="بوكس وسط فطائر دجاج 6 قطع" data-price="42" data-section="البوكسات">
+          <div class="item-info">
+            <span class="item-name">بوكس وسط فطائر دجاج 6 قطع</span>
+            <span class="item-price"><bdi>42</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بوكس وسط فطائر دجاج 6 قطع إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p36" data-name="بوكس وسط فطائر اسبيشل 6 قطع" data-price="45" data-section="البوكسات">
+          <div class="item-info">
+            <span class="item-name">بوكس وسط فطائر اسبيشل 6 قطع</span>
+            <span class="item-price"><bdi>45</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بوكس وسط فطائر اسبيشل 6 قطع إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p37" data-name="بوكس وسط فطائر فلافل 6 قطع" data-price="38" data-section="البوكسات">
+          <div class="item-info">
+            <span class="item-name">بوكس وسط فطائر فلافل 6 قطع</span>
+            <span class="item-price"><bdi>38</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بوكس وسط فطائر فلافل 6 قطع إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p38" data-name="بوكس وسط فطائر أجبان 6 قطع" data-price="22" data-section="البوكسات">
+          <div class="item-info">
+            <span class="item-name">بوكس وسط فطائر أجبان 6 قطع</span>
+            <span class="item-price"><bdi>22</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بوكس وسط فطائر أجبان 6 قطع إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p39" data-name="بوكس فطائر دجاج 14 قطعة" data-price="88" data-section="البوكسات">
+          <div class="item-info">
+            <span class="item-name">بوكس فطائر دجاج 14 قطعة</span>
+            <span class="item-price"><bdi>88</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بوكس فطائر دجاج 14 قطعة إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p40" data-name="بوكس فطائر نصف فلافل نصف دجاج 14 قطعة" data-price="74" data-section="البوكسات">
+          <div class="item-info">
+            <span class="item-name">بوكس فطائر نصف فلافل نصف دجاج 14 قطعة</span>
+            <span class="item-price"><bdi>74</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بوكس فطائر نصف فلافل نصف دجاج 14 قطعة إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p41" data-name="بوكس فطائر فلافل 14 قطعة" data-price="60" data-section="البوكسات">
+          <div class="item-info">
+            <span class="item-name">بوكس فطائر فلافل 14 قطعة</span>
+            <span class="item-price"><bdi>60</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بوكس فطائر فلافل 14 قطعة إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p42" data-name="بوكس فطائر أجبان 14 قطعة" data-price="55" data-section="البوكسات">
+          <div class="item-info">
+            <span class="item-name">بوكس فطائر أجبان 14 قطعة</span>
+            <span class="item-price"><bdi>55</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بوكس فطائر أجبان 14 قطعة إلى السلة">أضف</button>
+        </li></ul>
+      </section>
+      <section class="menu-block">
+        <h2>البيتزا</h2>
+        <ul class="items">
+        <li class="item" data-id="p43" data-name="بيتزا بيبروني (كبير)" data-price="22" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا بيبروني (كبير)</span>
+            <span class="item-price"><bdi>22</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا بيبروني (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p44" data-name="بيتزا بيبروني (وسط)" data-price="17" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا بيبروني (وسط)</span>
+            <span class="item-price"><bdi>17</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا بيبروني (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p45" data-name="بيتزا بيبروني (صغير)" data-price="12" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا بيبروني (صغير)</span>
+            <span class="item-price"><bdi>12</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا بيبروني (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p46" data-name="بيتزا مارجريتا (كبير)" data-price="20" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا مارجريتا (كبير)</span>
+            <span class="item-price"><bdi>20</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا مارجريتا (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p47" data-name="بيتزا مارجريتا (وسط)" data-price="15" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا مارجريتا (وسط)</span>
+            <span class="item-price"><bdi>15</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا مارجريتا (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p48" data-name="بيتزا مارجريتا (صغير)" data-price="10" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا مارجريتا (صغير)</span>
+            <span class="item-price"><bdi>10</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا مارجريتا (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p49" data-name="بيتزا نقانق (كبير)" data-price="20" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا نقانق (كبير)</span>
+            <span class="item-price"><bdi>20</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا نقانق (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p50" data-name="بيتزا نقانق (وسط)" data-price="15" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا نقانق (وسط)</span>
+            <span class="item-price"><bdi>15</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا نقانق (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p51" data-name="بيتزا نقانق (صغير)" data-price="10" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا نقانق (صغير)</span>
+            <span class="item-price"><bdi>10</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا نقانق (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p52" data-name="بيتزا خضار (كبير)" data-price="20" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا خضار (كبير)</span>
+            <span class="item-price"><bdi>20</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا خضار (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p53" data-name="بيتزا خضار (وسط)" data-price="15" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا خضار (وسط)</span>
+            <span class="item-price"><bdi>15</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا خضار (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p54" data-name="بيتزا خضار (صغير)" data-price="10" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا خضار (صغير)</span>
+            <span class="item-price"><bdi>10</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا خضار (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p55" data-name="بيتزا دجاج (كبير)" data-price="25" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا دجاج (كبير)</span>
+            <span class="item-price"><bdi>25</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا دجاج (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p56" data-name="بيتزا دجاج (وسط)" data-price="18" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا دجاج (وسط)</span>
+            <span class="item-price"><bdi>18</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا دجاج (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p57" data-name="بيتزا دجاج (صغير)" data-price="12" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا دجاج (صغير)</span>
+            <span class="item-price"><bdi>12</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا دجاج (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p58" data-name="بيتزا عش البليل (كبير)" data-price="20" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا عش البليل (كبير)</span>
+            <span class="item-price"><bdi>20</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا عش البليل (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p59" data-name="بيتزا عش البليل (وسط)" data-price="15" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا عش البليل (وسط)</span>
+            <span class="item-price"><bdi>15</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا عش البليل (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p60" data-name="بيتزا عش البليل (صغير)" data-price="10" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا عش البليل (صغير)</span>
+            <span class="item-price"><bdi>10</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا عش البليل (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p61" data-name="بيتزا مشكل أجبان (كبير)" data-price="20" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا مشكل أجبان (كبير)</span>
+            <span class="item-price"><bdi>20</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا مشكل أجبان (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p62" data-name="بيتزا مشكل أجبان (وسط)" data-price="17" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا مشكل أجبان (وسط)</span>
+            <span class="item-price"><bdi>17</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا مشكل أجبان (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p63" data-name="بيتزا مشكل أجبان (صغير)" data-price="12" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا مشكل أجبان (صغير)</span>
+            <span class="item-price"><bdi>12</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا مشكل أجبان (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p64" data-name="بيتزا دجاج بريكيو (كبير)" data-price="27" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا دجاج بريكيو (كبير)</span>
+            <span class="item-price"><bdi>27</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا دجاج بريكيو (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p65" data-name="بيتزا دجاج بريكيو (وسط)" data-price="20" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا دجاج بريكيو (وسط)</span>
+            <span class="item-price"><bdi>20</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا دجاج بريكيو (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p66" data-name="بيتزا دجاج بريكيو (صغير)" data-price="15" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا دجاج بريكيو (صغير)</span>
+            <span class="item-price"><bdi>15</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا دجاج بريكيو (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p67" data-name="بيتزا رانش (كبير)" data-price="27" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا رانش (كبير)</span>
+            <span class="item-price"><bdi>27</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا رانش (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p68" data-name="بيتزا رانش (وسط)" data-price="20" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا رانش (وسط)</span>
+            <span class="item-price"><bdi>20</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا رانش (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p69" data-name="بيتزا رانش (صغير)" data-price="15" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا رانش (صغير)</span>
+            <span class="item-price"><bdi>15</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا رانش (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p70" data-name="بيتزا فرن مقمرة (كبير)" data-price="27" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا فرن مقمرة (كبير)</span>
+            <span class="item-price"><bdi>27</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا فرن مقمرة (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p71" data-name="بيتزا فرن مقمرة (وسط)" data-price="20" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا فرن مقمرة (وسط)</span>
+            <span class="item-price"><bdi>20</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا فرن مقمرة (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p72" data-name="بيتزا فرن مقمرة (صغير)" data-price="15" data-section="البيتزا">
+          <div class="item-info">
+            <span class="item-name">بيتزا فرن مقمرة (صغير)</span>
+            <span class="item-price"><bdi>15</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بيتزا فرن مقمرة (صغير) إلى السلة">أضف</button>
+        </li></ul>
+      </section>
+      <section class="menu-block">
+        <h2>العريكة والمعصوب</h2>
+        <ul class="items">
+        <li class="item" data-id="p73" data-name="عريكة ملكي" data-price="17" data-section="العريكة والمعصوب">
+          <div class="item-info">
+            <span class="item-name">عريكة ملكي</span>
+            <span class="item-price"><bdi>17</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف عريكة ملكي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p74" data-name="عريكة قشطة عسل" data-price="12" data-section="العريكة والمعصوب">
+          <div class="item-info">
+            <span class="item-name">عريكة قشطة عسل</span>
+            <span class="item-price"><bdi>12</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف عريكة قشطة عسل إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p75" data-name="معصوب ملكي" data-price="17" data-section="العريكة والمعصوب">
+          <div class="item-info">
+            <span class="item-name">معصوب ملكي</span>
+            <span class="item-price"><bdi>17</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف معصوب ملكي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p76" data-name="معصوب قشطة عسل" data-price="12" data-section="العريكة والمعصوب">
+          <div class="item-info">
+            <span class="item-name">معصوب قشطة عسل</span>
+            <span class="item-price"><bdi>12</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف معصوب قشطة عسل إلى السلة">أضف</button>
+        </li></ul>
+      </section>
+      <section class="menu-block">
+        <h2>الصحون</h2>
+        <ul class="items">
+        <li class="item" data-id="p77" data-name="صحن فلافل (صغير)" data-price="15" data-section="الصحون">
+          <div class="item-info">
+            <span class="item-name">صحن فلافل (صغير)</span>
+            <span class="item-price"><bdi>15</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صحن فلافل (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p78" data-name="صحن فلافل (وسط)" data-price="26" data-section="الصحون">
+          <div class="item-info">
+            <span class="item-name">صحن فلافل (وسط)</span>
+            <span class="item-price"><bdi>26</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صحن فلافل (وسط) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p79" data-name="صحن فلافل (كبير)" data-price="42" data-section="الصحون">
+          <div class="item-info">
+            <span class="item-name">صحن فلافل (كبير)</span>
+            <span class="item-price"><bdi>42</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف صحن فلافل (كبير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p80" data-name="بطاطس (صغير)" data-price="5" data-section="الصحون">
+          <div class="item-info">
+            <span class="item-name">بطاطس (صغير)</span>
+            <span class="item-price"><bdi>5</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بطاطس (صغير) إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p81" data-name="بطاطس (وسط)" data-price="10" data-section="الصحون">
+          <div class="item-info">
+            <span class="item-name">بطاطس (وسط)</span>
+            <span class="item-price"><bdi>10</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف بطاطس (وسط) إلى السلة">أضف</button>
+        </li></ul>
+      </section>
+      <section class="menu-block">
+        <h2>المشروبات</h2>
+        <ul class="items">
+        <li class="item" data-id="p82" data-name="شاي" data-price="1" data-section="المشروبات">
+          <div class="item-info">
+            <span class="item-name">شاي</span>
+            <span class="item-price"><bdi>1</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف شاي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p83" data-name="كرك" data-price="2" data-section="المشروبات">
+          <div class="item-info">
+            <span class="item-name">كرك</span>
+            <span class="item-price"><bdi>2</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف كرك إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p84" data-name="مشروب غازي" data-price="3" data-section="المشروبات">
+          <div class="item-info">
+            <span class="item-name">مشروب غازي</span>
+            <span class="item-price"><bdi>3</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف مشروب غازي إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p85" data-name="عصير برتقال" data-price="2" data-section="المشروبات">
+          <div class="item-info">
+            <span class="item-name">عصير برتقال</span>
+            <span class="item-price"><bdi>2</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف عصير برتقال إلى السلة">أضف</button>
+        </li>
+        <li class="item" data-id="p86" data-name="ماء" data-price="1" data-section="المشروبات">
+          <div class="item-info">
+            <span class="item-name">ماء</span>
+            <span class="item-price"><bdi>1</bdi> ريال</span>
+          </div>
+          <button type="button" class="add" aria-label="أضف ماء إلى السلة">أضف</button>
+        </li></ul>
+      </section>
+</div>
+
+<div class="wrap hidden" id="view-cart">
+  <button class="back" type="button" id="back-to-menu">رجوع للقائمة</button>
+  <h1>سلة الطلب</h1>
+  <div class="card">
+    <div id="cart-lines"></div>
+    <div class="total"><span>الإجمالي</span><span><bdi id="cart-total">0</bdi> ريال</span></div>
+    <p class="note" id="cart-empty">السلة فارغة. أضف صنفًا واحدًا على الأقل.</p>
+  </div>
+
+  <div class="card" style="margin-top:14px">
+    <h2 style="margin-top:0">بيانات الطلب</h2>
+    <label for="f-name">الاسم</label>
+    <input id="f-name" type="text" autocomplete="name" required>
+    <label for="f-phone">رقم الجوال (واتساب)</label>
+    <input id="f-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" required>
+    <label for="f-mode">طريقة الاستلام</label>
+    <select id="f-mode">
+      <option value="pickup">استلام من الفرع</option>
+      <option value="delivery">توصيل إلى العنوان</option>
+    </select>
+    <div id="delivery-fields" class="hidden">
+      <label for="f-address">العنوان داخل الرياض</label>
+      <textarea id="f-address" rows="2" placeholder="الحي، الشارع، رقم المبنى"></textarea>
+      <label for="f-distance">المسافة من الفرع</label>
+      <select id="f-distance">
+        <option value="in">ضمن 10 كم (توصيل مجاني)</option>
+        <option value="out">أبعد من 10 كم (أجرة توصيل تُبلغك بها الفرع)</option>
+      </select>
+    </div>
+    <label for="f-notes">ملاحظات (اختياري)</label>
+    <textarea id="f-notes" rows="2" placeholder="بدون بصل، صوص إضافي…"></textarea>
+    <label for="f-pay">طريقة الدفع</label>
+    <select id="f-pay">
+      <option value="cod">الدفع عند الاستلام نقدًا</option>
+    </select>
+    <button class="primary" type="button" id="place-order">تأكيد الطلب</button>
+    <p class="note">لا نطلب أي تسجيل أو نشرة بريدية. تأكيد الطلب يفتح لك صفحة تأكيد برقم الطلب والوقت المتوقع.</p>
+  </div>
+</div>
+
+<div class="wrap hidden" id="view-done">
+  <div class="card">
+    <div class="ok">
+      <div>تم استلام طلبك</div>
+      <div class="order-no" id="done-no">—</div>
+      <div id="done-when" class="note"></div>
+    </div>
+    <h2>ملخص الطلب</h2>
+    <div id="done-lines"></div>
+    <div class="total"><span>الإجمالي</span><span><bdi id="done-total">0</bdi> ريال</span></div>
+    <p class="note" id="done-pay"></p>
+    <p class="note" id="done-delivery"></p>
+    <a class="primary" id="wa-link" style="display:block;text-align:center;text-decoration:none"
+       href="#" target="_blank" rel="noopener">إرسال الطلب للفرع على واتساب</a>
+    <button class="back" type="button" id="new-order" style="margin-top:14px">طلب جديد</button>
+  </div>
+</div>
+
+<div class="bar hidden" id="bar">
+  <span><bdi id="bar-count">0</bdi> صنف · <bdi id="bar-total">0</bdi> ريال</span>
+  <button type="button" id="go-cart">عرض السلة</button>
+</div>
+
+<footer>
+  فرن مقمرة للوجبات السريعة · طريق الصحابة، إشبيلية، الرياض 13225 · <bdi>054 996 2461</bdi><br>
+  <a href="policies.html">سياسة التوصيل والإرجاع</a> · <a href="index.html">القائمة</a>
+</footer>
+
+<script>
+const PRODUCTS = [{"id": "p1", "section": "الفطائر والصامولي", "name": "فطيرة فلافل", "price": 10.0}, {"id": "p2", "section": "الفطائر والصامولي", "name": "صامولي فلافل", "price": 5.0}, {"id": "p3", "section": "الفطائر والصامولي", "name": "فطيرة كبدة", "price": 10.0}, {"id": "p4", "section": "الفطائر والصامولي", "name": "صامولي كبدة", "price": 4.0}, {"id": "p5", "section": "الفطائر والصامولي", "name": "فطيرة بيض مسلوق", "price": 6.0}, {"id": "p6", "section": "الفطائر والصامولي", "name": "صامولي بيض مسلوق", "price": 2.0}, {"id": "p7", "section": "الفطائر والصامولي", "name": "فطيرة تونة", "price": 10.0}, {"id": "p8", "section": "الفطائر والصامولي", "name": "صامولي تونة", "price": 6.0}, {"id": "p9", "section": "الفطائر والصامولي", "name": "فطيرة شكشوكة", "price": 7.0}, {"id": "p10", "section": "الفطائر والصامولي", "name": "صامولي شكشوكة", "price": 4.0}, {"id": "p11", "section": "الفطائر والصامولي", "name": "فطيرة بطاطس", "price": 6.0}, {"id": "p12", "section": "الفطائر والصامولي", "name": "صامولي بطاطس", "price": 3.0}, {"id": "p13", "section": "الفطائر والصامولي", "name": "فطيرة بيض مقلي", "price": 5.0}, {"id": "p14", "section": "الفطائر والصامولي", "name": "صامولي بيض مقلي", "price": 2.0}, {"id": "p15", "section": "الفطائر والصامولي", "name": "فطيرة دجاج", "price": 14.0}, {"id": "p16", "section": "الفطائر والصامولي", "name": "صامولي دجاج", "price": 4.0}, {"id": "p17", "section": "الفطائر والصامولي", "name": "فطيرة حلومي", "price": 7.0}, {"id": "p18", "section": "الفطائر والصامولي", "name": "صامولي حلومي", "price": 7.0}, {"id": "p19", "section": "الفطائر والصامولي", "name": "فطيرة جبن سائل", "price": 7.0}, {"id": "p20", "section": "الفطائر والصامولي", "name": "صامولي جبن سائل", "price": 2.0}, {"id": "p21", "section": "الفطائر والصامولي", "name": "فطيرة جبنة عكاوي", "price": 7.0}, {"id": "p22", "section": "الفطائر والصامولي", "name": "صامولي جبنة عكاوي", "price": 5.0}, {"id": "p23", "section": "الفطائر والصامولي", "name": "فطيرة جبنة شيدر", "price": 7.0}, {"id": "p24", "section": "الفطائر والصامولي", "name": "صامولي جبنة شيدر", "price": 6.0}, {"id": "p25", "section": "سندويتشات الفلافل", "name": "سندويتش مشكل فلافل عادي", "price": 5.0}, {"id": "p26", "section": "سندويتشات الفلافل", "name": "سندويتش فلافل جبن", "price": 6.0}, {"id": "p27", "section": "سندويتشات الفلافل", "name": "سندويتش فلافل حمص", "price": 6.0}, {"id": "p28", "section": "سندويتشات الفلافل", "name": "سندويتش مشكل فلافل بالبيض", "price": 6.0}, {"id": "p29", "section": "سندويتشات الفلافل", "name": "سندويتش مشكل فلافل حمص بيض", "price": 7.0}, {"id": "p30", "section": "سندويتشات الفلافل", "name": "فطيرة فلافل سبشل", "price": 12.0}, {"id": "p31", "section": "سندويتشات الفلافل", "name": "سندويتش فلافل عربي", "price": 10.0}, {"id": "p32", "section": "سندويتشات الفلافل", "name": "سندويتش عربي دجاج", "price": 12.0}, {"id": "p33", "section": "سندويتشات الفلافل", "name": "سندويتش عربي نقانق", "price": 12.0}, {"id": "p34", "section": "سندويتشات الفلافل", "name": "فطيرة نقانق", "price": 14.0}, {"id": "p35", "section": "البوكسات", "name": "بوكس وسط فطائر دجاج 6 قطع", "price": 42.0}, {"id": "p36", "section": "البوكسات", "name": "بوكس وسط فطائر اسبيشل 6 قطع", "price": 45.0}, {"id": "p37", "section": "البوكسات", "name": "بوكس وسط فطائر فلافل 6 قطع", "price": 38.0}, {"id": "p38", "section": "البوكسات", "name": "بوكس وسط فطائر أجبان 6 قطع", "price": 22.0}, {"id": "p39", "section": "البوكسات", "name": "بوكس فطائر دجاج 14 قطعة", "price": 88.0}, {"id": "p40", "section": "البوكسات", "name": "بوكس فطائر نصف فلافل نصف دجاج 14 قطعة", "price": 74.0}, {"id": "p41", "section": "البوكسات", "name": "بوكس فطائر فلافل 14 قطعة", "price": 60.0}, {"id": "p42", "section": "البوكسات", "name": "بوكس فطائر أجبان 14 قطعة", "price": 55.0}, {"id": "p43", "section": "البيتزا", "name": "بيتزا بيبروني (كبير)", "price": 22.0}, {"id": "p44", "section": "البيتزا", "name": "بيتزا بيبروني (وسط)", "price": 17.0}, {"id": "p45", "section": "البيتزا", "name": "بيتزا بيبروني (صغير)", "price": 12.0}, {"id": "p46", "section": "البيتزا", "name": "بيتزا مارجريتا (كبير)", "price": 20.0}, {"id": "p47", "section": "البيتزا", "name": "بيتزا مارجريتا (وسط)", "price": 15.0}, {"id": "p48", "section": "البيتزا", "name": "بيتزا مارجريتا (صغير)", "price": 10.0}, {"id": "p49", "section": "البيتزا", "name": "بيتزا نقانق (كبير)", "price": 20.0}, {"id": "p50", "section": "البيتزا", "name": "بيتزا نقانق (وسط)", "price": 15.0}, {"id": "p51", "section": "البيتزا", "name": "بيتزا نقانق (صغير)", "price": 10.0}, {"id": "p52", "section": "البيتزا", "name": "بيتزا خضار (كبير)", "price": 20.0}, {"id": "p53", "section": "البيتزا", "name": "بيتزا خضار (وسط)", "price": 15.0}, {"id": "p54", "section": "البيتزا", "name": "بيتزا خضار (صغير)", "price": 10.0}, {"id": "p55", "section": "البيتزا", "name": "بيتزا دجاج (كبير)", "price": 25.0}, {"id": "p56", "section": "البيتزا", "name": "بيتزا دجاج (وسط)", "price": 18.0}, {"id": "p57", "section": "البيتزا", "name": "بيتزا دجاج (صغير)", "price": 12.0}, {"id": "p58", "section": "البيتزا", "name": "بيتزا عش البليل (كبير)", "price": 20.0}, {"id": "p59", "section": "البيتزا", "name": "بيتزا عش البليل (وسط)", "price": 15.0}, {"id": "p60", "section": "البيتزا", "name": "بيتزا عش البليل (صغير)", "price": 10.0}, {"id": "p61", "section": "البيتزا", "name": "بيتزا مشكل أجبان (كبير)", "price": 20.0}, {"id": "p62", "section": "البيتزا", "name": "بيتزا مشكل أجبان (وسط)", "price": 17.0}, {"id": "p63", "section": "البيتزا", "name": "بيتزا مشكل أجبان (صغير)", "price": 12.0}, {"id": "p64", "section": "البيتزا", "name": "بيتزا دجاج بريكيو (كبير)", "price": 27.0}, {"id": "p65", "section": "البيتزا", "name": "بيتزا دجاج بريكيو (وسط)", "price": 20.0}, {"id": "p66", "section": "البيتزا", "name": "بيتزا دجاج بريكيو (صغير)", "price": 15.0}, {"id": "p67", "section": "البيتزا", "name": "بيتزا رانش (كبير)", "price": 27.0}, {"id": "p68", "section": "البيتزا", "name": "بيتزا رانش (وسط)", "price": 20.0}, {"id": "p69", "section": "البيتزا", "name": "بيتزا رانش (صغير)", "price": 15.0}, {"id": "p70", "section": "البيتزا", "name": "بيتزا فرن مقمرة (كبير)", "price": 27.0}, {"id": "p71", "section": "البيتزا", "name": "بيتزا فرن مقمرة (وسط)", "price": 20.0}, {"id": "p72", "section": "البيتزا", "name": "بيتزا فرن مقمرة (صغير)", "price": 15.0}, {"id": "p73", "section": "العريكة والمعصوب", "name": "عريكة ملكي", "price": 17.0}, {"id": "p74", "section": "العريكة والمعصوب", "name": "عريكة قشطة عسل", "price": 12.0}, {"id": "p75", "section": "العريكة والمعصوب", "name": "معصوب ملكي", "price": 17.0}, {"id": "p76", "section": "العريكة والمعصوب", "name": "معصوب قشطة عسل", "price": 12.0}, {"id": "p77", "section": "الصحون", "name": "صحن فلافل (صغير)", "price": 15.0}, {"id": "p78", "section": "الصحون", "name": "صحن فلافل (وسط)", "price": 26.0}, {"id": "p79", "section": "الصحون", "name": "صحن فلافل (كبير)", "price": 42.0}, {"id": "p80", "section": "الصحون", "name": "بطاطس (صغير)", "price": 5.0}, {"id": "p81", "section": "الصحون", "name": "بطاطس (وسط)", "price": 10.0}, {"id": "p82", "section": "المشروبات", "name": "شاي", "price": 1.0}, {"id": "p83", "section": "المشروبات", "name": "كرك", "price": 2.0}, {"id": "p84", "section": "المشروبات", "name": "مشروب غازي", "price": 3.0}, {"id": "p85", "section": "المشروبات", "name": "عصير برتقال", "price": 2.0}, {"id": "p86", "section": "المشروبات", "name": "ماء", "price": 1.0}];
+const CART_KEY = 'mqm_cart_v1';
+let cart = JSON.parse(localStorage.getItem(CART_KEY) || '{}');
+
+const el = id => document.getElementById(id);
+const money = n => (Math.round(n * 100) / 100).toLocaleString('en-US');
+
+function saveCart() { localStorage.setItem(CART_KEY, JSON.stringify(cart)); }
+
+function totals() {
+  let count = 0, total = 0;
+  for (const id in cart) {
+    const p = PRODUCTS.find(x => x.id === id);
+    if (!p) continue;
+    count += cart[id];
+    total += p.price * cart[id];
+  }
+  return { count, total };
+}
+
+function renderBar() {
+  const t = totals();
+  el('bar-count').textContent = t.count;
+  el('bar-total').textContent = money(t.total);
+  el('bar').classList.toggle('hidden', t.count === 0);
+}
+
+function renderCart() {
+  const box = el('cart-lines');
+  box.innerHTML = '';
+  let any = false;
+  for (const id in cart) {
+    const p = PRODUCTS.find(x => x.id === id);
+    if (!p) continue;
+    any = true;
+    const line = document.createElement('div');
+    line.className = 'cart-line';
+    line.innerHTML = `<div><div class="item-name"></div>
+        <div class="item-price"><bdi>${money(p.price)}</bdi> ريال</div></div>
+      <div class="qty">
+        <button type="button" data-act="minus" data-id="${p.id}" aria-label="أنقص">−</button>
+        <span>${cart[id]}</span>
+        <button type="button" data-act="plus" data-id="${p.id}" aria-label="زد">+</button>
+        <button type="button" data-act="del" data-id="${p.id}" aria-label="احذف">حذف</button>
+      </div>`;
+    line.querySelector('.item-name').textContent = p.name;
+    box.appendChild(line);
+  }
+  el('cart-empty').classList.toggle('hidden', any);
+  el('cart-total').textContent = money(totals().total);
+  el('place-order').disabled = !any;
+  renderBar();
+}
+
+document.addEventListener('click', e => {
+  const add = e.target.closest('.add');
+  if (add) {
+    const li = add.closest('.item');
+    const id = li.dataset.id;
+    cart[id] = (cart[id] || 0) + 1;
+    saveCart(); renderBar();
+    add.textContent = 'أُضيف ✓';
+    setTimeout(() => add.textContent = 'أضف', 900);
+    return;
+  }
+  const act = e.target.closest('[data-act]');
+  if (act) {
+    const id = act.dataset.id;
+    if (act.dataset.act === 'plus') cart[id]++;
+    if (act.dataset.act === 'minus') { cart[id]--; if (cart[id] <= 0) delete cart[id]; }
+    if (act.dataset.act === 'del') delete cart[id];
+    saveCart(); renderCart();
+  }
+});
+
+el('go-cart').addEventListener('click', () => {
+  el('view-menu').classList.add('hidden');
+  el('view-cart').classList.remove('hidden');
+  renderCart();
+  window.scrollTo(0, 0);
+});
+el('back-to-menu').addEventListener('click', () => {
+  el('view-cart').classList.add('hidden');
+  el('view-menu').classList.remove('hidden');
+});
+el('f-mode').addEventListener('change', e => {
+  el('delivery-fields').classList.toggle('hidden', e.target.value !== 'delivery');
+});
+
+function orderNumber() {
+  const d = new Date();
+  const p = n => String(n).padStart(2, '0');
+  return 'MQ' + p(d.getDate()) + p(d.getHours()) + p(d.getMinutes()) + Math.floor(Math.random() * 90 + 10);
+}
+
+function expectedTime(mode) {
+  const d = new Date(Date.now() + (mode === 'delivery' ? 60 : 45) * 60000);
+  const time = d.toLocaleTimeString('ar-SA', { hour: '2-digit', minute: '2-digit' });
+  const day = d.toLocaleDateString('ar-SA', { weekday: 'long', day: 'numeric', month: 'long' });
+  return day + ' — ' + time;
+}
+
+el('place-order').addEventListener('click', () => {
+  const t = totals();
+  if (!t.count) return;
+  const name = el('f-name').value.trim();
+  const phone = el('f-phone').value.trim();
+  const mode = el('f-mode').value;
+  const address = el('f-address').value.trim();
+  const distance = el('f-distance').value;
+  const notes = el('f-notes').value.trim();
+  if (!name) { el('f-name').focus(); alert('اكتب الاسم'); return; }
+  if (!/^0?5\d{8}$/.test(phone.replace(/[^0-9]/g, ''))) { el('f-phone').focus(); alert('اكتب رقم جوال سعودي صحيح يبدأ بـ 05'); return; }
+  if (mode === 'delivery' && !address) { el('f-address').focus(); alert('اكتب العنوان للتوصيل'); return; }
+
+  const no = orderNumber();
+  const when = expectedTime(mode);
+  const lines = [];
+  for (const id in cart) {
+    const p = PRODUCTS.find(x => x.id === id);
+    if (!p) continue;
+    lines.push({ name: p.name, qty: cart[id], price: p.price });
+  }
+
+  el('done-no').textContent = 'رقم الطلب ' + no;
+  el('done-when').textContent = (mode === 'delivery' ? 'التوصيل المتوقع: ' : 'الاستلام المتوقع: ') + when;
+  el('done-total').textContent = money(t.total);
+  const box = el('done-lines');
+  box.innerHTML = '';
+  lines.forEach(l => {
+    const row = document.createElement('div');
+    row.className = 'cart-line';
+    row.innerHTML = '<span></span><span><bdi></bdi></span>';
+    row.querySelector('span').textContent = l.qty + ' × ' + l.name;
+    row.querySelector('bdi').textContent = money(l.price * l.qty) + ' ريال';
+    box.appendChild(row);
+  });
+  el('done-pay').textContent = 'الدفع: نقدًا عند ' + (mode === 'delivery' ? 'التسليم' : 'الاستلام من الفرع') + '.';
+  el('done-delivery').textContent = mode === 'delivery'
+    ? (distance === 'in' ? 'التوصيل مجاني (ضمن 10 كم من الفرع).' : 'خارج نطاق 10 كم: تُبلغك الفرع بأجرة التوصيل قبل التنفيذ.')
+    : 'الاستلام من الفرع: طريق الصحابة، إشبيلية، الرياض 13225.';
+
+  const msg = ['طلب جديد ' + no,
+    'الاسم: ' + name, 'الجوال: ' + phone,
+    mode === 'delivery' ? 'توصيل: ' + address + (distance === 'in' ? ' (ضمن 10 كم)' : ' (أبعد من 10 كم)') : 'استلام من الفرع',
+    ...lines.map(l => l.qty + ' × ' + l.name + ' = ' + money(l.price * l.qty)),
+    'الإجمالي: ' + money(t.total) + ' ريال',
+    'الدفع: نقدًا عند ' + (mode === 'delivery' ? 'التسليم' : 'الاستلام'),
+    'الوقت المتوقع: ' + when,
+    notes ? 'ملاحظات: ' + notes : ''].filter(Boolean).join('\n');
+  el('wa-link').href = 'https://wa.me/966549962461?text=' + encodeURIComponent(msg);
+
+  el('view-cart').classList.add('hidden');
+  el('view-done').classList.remove('hidden');
+  el('bar').classList.add('hidden');
+  window.scrollTo(0, 0);
+});
+
+el('new-order').addEventListener('click', () => {
+  cart = {}; saveCart();
+  el('view-done').classList.add('hidden');
+  el('view-menu').classList.remove('hidden');
+  renderBar();
+});
+
+renderBar();
+</script>
+</body>
+</html>
